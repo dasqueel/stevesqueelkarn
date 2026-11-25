@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-11-22T18:21:38.045Z",
+  "updatedAt": "2026-11-25T20:25:04.824Z",
   "teams": {
     "2": {
       "espnId": "2",
@@ -7503,11 +7503,11 @@
     },
     "193": {
       "espnId": "193",
-      "wins": 7,
+      "wins": 8,
       "losses": 4,
-      "played": 11,
+      "played": 12,
       "scheduled": 12,
-      "remaining": 1,
+      "remaining": 0,
       "excludedCCG": 0,
       "scheduleIncomplete": false,
       "games": [
@@ -7635,9 +7635,9 @@
         {
           "week": 13,
           "date": "2026-11-25T00:00:00.000Z",
-          "completed": false,
-          "result": null,
-          "score": null,
+          "completed": true,
+          "result": "W",
+          "score": "28-24",
           "homeAway": "away",
           "oppName": "Western Michigan Broncos",
           "oppAbbr": "WMU",
@@ -14703,11 +14703,11 @@
     },
     "2199": {
       "espnId": "2199",
-      "wins": 4,
+      "wins": 5,
       "losses": 7,
-      "played": 11,
+      "played": 12,
       "scheduled": 12,
-      "remaining": 1,
+      "remaining": 0,
       "excludedCCG": 0,
       "scheduleIncomplete": false,
       "games": [
@@ -14835,9 +14835,9 @@
         {
           "week": 13,
           "date": "2026-11-25T00:00:00.000Z",
-          "completed": false,
-          "result": null,
-          "score": null,
+          "completed": true,
+          "result": "W",
+          "score": "17-12",
           "homeAway": "home",
           "oppName": "Kent State Golden Flashes",
           "oppAbbr": "KENT",
@@ -15712,10 +15712,10 @@
     "2309": {
       "espnId": "2309",
       "wins": 3,
-      "losses": 8,
-      "played": 11,
+      "losses": 9,
+      "played": 12,
       "scheduled": 12,
-      "remaining": 1,
+      "remaining": 0,
       "excludedCCG": 0,
       "scheduleIncomplete": false,
       "games": [
@@ -15843,9 +15843,9 @@
         {
           "week": 13,
           "date": "2026-11-25T00:00:00.000Z",
-          "completed": false,
-          "result": null,
-          "score": null,
+          "completed": true,
+          "result": "L",
+          "score": "12-17",
           "homeAway": "away",
           "oppName": "Eastern Michigan Eagles",
           "oppAbbr": "EMU",
@@ -19600,10 +19600,10 @@
     "2711": {
       "espnId": "2711",
       "wins": 8,
-      "losses": 3,
-      "played": 11,
+      "losses": 4,
+      "played": 12,
       "scheduled": 12,
-      "remaining": 1,
+      "remaining": 0,
       "excludedCCG": 0,
       "scheduleIncomplete": false,
       "games": [
@@ -19731,9 +19731,9 @@
         {
           "week": 13,
           "date": "2026-11-25T00:00:00.000Z",
-          "completed": false,
-          "result": null,
-          "score": null,
+          "completed": true,
+          "result": "L",
+          "score": "24-28",
           "homeAway": "home",
           "oppName": "Miami (OH) RedHawks",
           "oppAbbr": "M-OH",
