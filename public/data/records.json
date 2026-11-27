@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-11-25T20:25:04.824Z",
+  "updatedAt": "2026-11-27T19:51:06.926Z",
   "teams": {
     "2": {
       "espnId": "2",
@@ -6770,7 +6770,7 @@
         },
         {
           "week": 13,
-          "date": "2026-11-27T17:00:00.000Z",
+          "date": "2026-11-27T17:08:00.000Z",
           "completed": false,
           "result": null,
           "score": null,
@@ -10388,7 +10388,7 @@
       "played": 11,
       "scheduled": 12,
       "remaining": 1,
-      "excludedCCG": 0,
+      "excludedCCG": 1,
       "scheduleIncomplete": false,
       "games": [
         {
@@ -15410,7 +15410,7 @@
         },
         {
           "week": 13,
-          "date": "2026-11-27T17:00:00.000Z",
+          "date": "2026-11-27T17:08:00.000Z",
           "completed": false,
           "result": null,
           "score": null,
@@ -18448,10 +18448,10 @@
     "2628": {
       "espnId": "2628",
       "wins": 5,
-      "losses": 6,
-      "played": 11,
+      "losses": 7,
+      "played": 12,
       "scheduled": 12,
-      "remaining": 1,
+      "remaining": 0,
       "excludedCCG": 0,
       "scheduleIncomplete": false,
       "games": [
@@ -18579,9 +18579,9 @@
         {
           "week": 13,
           "date": "2026-11-27T01:00:00.000Z",
-          "completed": false,
-          "result": null,
-          "score": null,
+          "completed": true,
+          "result": "L",
+          "score": "27-48",
           "homeAway": "away",
           "oppName": "Texas Tech Red Raiders",
           "oppAbbr": "TTU",
@@ -19023,12 +19023,12 @@
     },
     "2641": {
       "espnId": "2641",
-      "wins": 10,
+      "wins": 11,
       "losses": 1,
-      "played": 11,
+      "played": 12,
       "scheduled": 12,
-      "remaining": 1,
-      "excludedCCG": 0,
+      "remaining": 0,
+      "excludedCCG": 1,
       "scheduleIncomplete": false,
       "games": [
         {
@@ -19155,9 +19155,9 @@
         {
           "week": 13,
           "date": "2026-11-27T01:00:00.000Z",
-          "completed": false,
-          "result": null,
-          "score": null,
+          "completed": true,
+          "result": "W",
+          "score": "48-27",
           "homeAway": "home",
           "oppName": "TCU Horned Frogs",
           "oppAbbr": "TCU",
