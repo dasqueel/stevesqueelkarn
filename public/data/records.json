@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-11-29T04:38:31.394Z",
+  "updatedAt": "2026-11-29T04:48:24.246Z",
   "teams": {
     "2": {
       "espnId": "2",
@@ -1604,7 +1604,7 @@
       "played": 12,
       "scheduled": 12,
       "remaining": 0,
-      "excludedCCG": 0,
+      "excludedCCG": 1,
       "scheduleIncomplete": false,
       "games": [
         {
