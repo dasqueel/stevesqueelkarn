@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-11-29T04:48:24.246Z",
+  "updatedAt": "2026-11-29T05:09:45.482Z",
   "teams": {
     "2": {
       "espnId": "2",
@@ -16863,11 +16863,11 @@
     },
     "2439": {
       "espnId": "2439",
-      "wins": 7,
+      "wins": 8,
       "losses": 4,
-      "played": 11,
+      "played": 12,
       "scheduled": 12,
-      "remaining": 1,
+      "remaining": 0,
       "excludedCCG": 0,
       "scheduleIncomplete": false,
       "games": [
@@ -16995,9 +16995,9 @@
         {
           "week": 13,
           "date": "2026-11-29T02:00:00.000Z",
-          "completed": false,
-          "result": null,
-          "score": null,
+          "completed": true,
+          "result": "W",
+          "score": "34-14",
           "homeAway": "home",
           "oppName": "Nevada Wolf Pack",
           "oppAbbr": "NEV",
@@ -17008,10 +17008,10 @@
     "2440": {
       "espnId": "2440",
       "wins": 5,
-      "losses": 6,
-      "played": 11,
+      "losses": 7,
+      "played": 12,
       "scheduled": 12,
-      "remaining": 1,
+      "remaining": 0,
       "excludedCCG": 0,
       "scheduleIncomplete": false,
       "games": [
@@ -17139,9 +17139,9 @@
         {
           "week": 13,
           "date": "2026-11-29T02:00:00.000Z",
-          "completed": false,
-          "result": null,
-          "score": null,
+          "completed": true,
+          "result": "L",
+          "score": "14-34",
           "homeAway": "away",
           "oppName": "UNLV Rebels",
           "oppAbbr": "UNLV",
