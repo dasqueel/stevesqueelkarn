@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-11-29T05:09:45.482Z",
+  "updatedAt": "2026-11-29T05:50:16.108Z",
   "teams": {
     "2": {
       "espnId": "2",
@@ -581,10 +581,10 @@
     "9": {
       "espnId": "9",
       "wins": 6,
-      "losses": 5,
-      "played": 11,
+      "losses": 6,
+      "played": 12,
       "scheduled": 12,
-      "remaining": 1,
+      "remaining": 0,
       "excludedCCG": 0,
       "scheduleIncomplete": false,
       "games": [
@@ -712,9 +712,9 @@
         {
           "week": 13,
           "date": "2026-11-29T02:00:00.000Z",
-          "completed": false,
-          "result": null,
-          "score": null,
+          "completed": true,
+          "result": "L",
+          "score": "21-42",
           "homeAway": "away",
           "oppName": "Arizona Wildcats",
           "oppAbbr": "ARIZ",
@@ -724,11 +724,11 @@
     },
     "12": {
       "espnId": "12",
-      "wins": 8,
+      "wins": 9,
       "losses": 3,
-      "played": 11,
+      "played": 12,
       "scheduled": 12,
-      "remaining": 1,
+      "remaining": 0,
       "excludedCCG": 0,
       "scheduleIncomplete": false,
       "games": [
@@ -856,9 +856,9 @@
         {
           "week": 13,
           "date": "2026-11-29T02:00:00.000Z",
-          "completed": false,
-          "result": null,
-          "score": null,
+          "completed": true,
+          "result": "W",
+          "score": "42-21",
           "homeAway": "home",
           "oppName": "Arizona State Sun Devils",
           "oppAbbr": "ASU",
