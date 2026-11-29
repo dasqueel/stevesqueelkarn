@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-11-29T05:50:16.108Z",
+  "updatedAt": "2026-11-29T19:04:33.431Z",
   "teams": {
     "2": {
       "espnId": "2",
@@ -869,10 +869,10 @@
     "16": {
       "espnId": "16",
       "wins": 2,
-      "losses": 9,
-      "played": 11,
+      "losses": 10,
+      "played": 12,
       "scheduled": 12,
-      "remaining": 1,
+      "remaining": 0,
       "excludedCCG": 0,
       "scheduleIncomplete": false,
       "games": [
@@ -1000,9 +1000,9 @@
         {
           "week": 13,
           "date": "2026-11-29T04:00:00.000Z",
-          "completed": false,
-          "result": null,
-          "score": null,
+          "completed": true,
+          "result": "L",
+          "score": "13-16",
           "homeAway": "away",
           "oppName": "Hawai'i Rainbow Warriors",
           "oppAbbr": "HAW",
@@ -3327,11 +3327,11 @@
     },
     "62": {
       "espnId": "62",
-      "wins": 3,
+      "wins": 4,
       "losses": 8,
-      "played": 11,
+      "played": 12,
       "scheduled": 12,
-      "remaining": 1,
+      "remaining": 0,
       "excludedCCG": 0,
       "scheduleIncomplete": false,
       "games": [
@@ -3459,9 +3459,9 @@
         {
           "week": 13,
           "date": "2026-11-29T04:00:00.000Z",
-          "completed": false,
-          "result": null,
-          "score": null,
+          "completed": true,
+          "result": "W",
+          "score": "16-13",
           "homeAway": "home",
           "oppName": "Sacramento State Hornets",
           "oppAbbr": "SAC",
@@ -8367,11 +8367,11 @@
     },
     "204": {
       "espnId": "204",
-      "wins": 6,
+      "wins": 7,
       "losses": 5,
-      "played": 11,
+      "played": 12,
       "scheduled": 12,
-      "remaining": 1,
+      "remaining": 0,
       "excludedCCG": 0,
       "scheduleIncomplete": false,
       "games": [
@@ -8499,9 +8499,9 @@
         {
           "week": 13,
           "date": "2026-11-29T03:00:00.000Z",
-          "completed": false,
-          "result": null,
-          "score": null,
+          "completed": true,
+          "result": "W",
+          "score": "38-10",
           "homeAway": "away",
           "oppName": "Fresno State Bulldogs",
           "oppAbbr": "FRES",
@@ -9376,10 +9376,10 @@
     "239": {
       "espnId": "239",
       "wins": 6,
-      "losses": 5,
-      "played": 11,
+      "losses": 6,
+      "played": 12,
       "scheduled": 12,
-      "remaining": 1,
+      "remaining": 0,
       "excludedCCG": 0,
       "scheduleIncomplete": false,
       "games": [
@@ -9507,9 +9507,9 @@
         {
           "week": 13,
           "date": "2026-11-29T02:30:00.000Z",
-          "completed": false,
-          "result": null,
-          "score": null,
+          "completed": true,
+          "result": "L",
+          "score": "27-30",
           "homeAway": "away",
           "oppName": "Houston Cougars",
           "oppAbbr": "HOU",
@@ -9807,11 +9807,11 @@
     },
     "248": {
       "espnId": "248",
-      "wins": 8,
+      "wins": 9,
       "losses": 3,
-      "played": 11,
+      "played": 12,
       "scheduled": 12,
-      "remaining": 1,
+      "remaining": 0,
       "excludedCCG": 0,
       "scheduleIncomplete": false,
       "games": [
@@ -9939,9 +9939,9 @@
         {
           "week": 13,
           "date": "2026-11-29T02:30:00.000Z",
-          "completed": false,
-          "result": null,
-          "score": null,
+          "completed": true,
+          "result": "W",
+          "score": "30-27",
           "homeAway": "home",
           "oppName": "Baylor Bears",
           "oppAbbr": "BAY",
@@ -11680,10 +11680,10 @@
     "278": {
       "espnId": "278",
       "wins": 6,
-      "losses": 5,
-      "played": 11,
+      "losses": 6,
+      "played": 12,
       "scheduled": 12,
-      "remaining": 1,
+      "remaining": 0,
       "excludedCCG": 0,
       "scheduleIncomplete": false,
       "games": [
@@ -11811,9 +11811,9 @@
         {
           "week": 13,
           "date": "2026-11-29T03:00:00.000Z",
-          "completed": false,
-          "result": null,
-          "score": null,
+          "completed": true,
+          "result": "L",
+          "score": "10-38",
           "homeAway": "home",
           "oppName": "Oregon State Beavers",
           "oppAbbr": "ORST",
@@ -12400,10 +12400,10 @@
     "326": {
       "espnId": "326",
       "wins": 7,
-      "losses": 4,
-      "played": 11,
+      "losses": 5,
+      "played": 12,
       "scheduled": 12,
-      "remaining": 1,
+      "remaining": 0,
       "excludedCCG": 0,
       "scheduleIncomplete": false,
       "games": [
@@ -12531,9 +12531,9 @@
         {
           "week": 13,
           "date": "2026-11-29T02:30:00.000Z",
-          "completed": false,
-          "result": null,
-          "score": null,
+          "completed": true,
+          "result": "L",
+          "score": "31-37",
           "homeAway": "away",
           "oppName": "Utah State Aggies",
           "oppAbbr": "USU",
@@ -12543,11 +12543,11 @@
     },
     "328": {
       "espnId": "328",
-      "wins": 4,
+      "wins": 5,
       "losses": 7,
-      "played": 11,
+      "played": 12,
       "scheduled": 12,
-      "remaining": 1,
+      "remaining": 0,
       "excludedCCG": 0,
       "scheduleIncomplete": false,
       "games": [
@@ -12675,9 +12675,9 @@
         {
           "week": 13,
           "date": "2026-11-29T02:30:00.000Z",
-          "completed": false,
-          "result": null,
-          "score": null,
+          "completed": true,
+          "result": "W",
+          "score": "37-31",
           "homeAway": "home",
           "oppName": "Texas State Bobcats",
           "oppAbbr": "TXST",
@@ -17156,7 +17156,7 @@
       "played": 12,
       "scheduled": 12,
       "remaining": 0,
-      "excludedCCG": 0,
+      "excludedCCG": 1,
       "scheduleIncomplete": false,
       "games": [
         {
