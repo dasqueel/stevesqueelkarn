@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-11-29T19:04:33.431Z",
+  "updatedAt": "2026-12-13T02:38:15.756Z",
   "teams": {
     "2": {
       "espnId": "2",
@@ -13119,11 +13119,11 @@
     },
     "349": {
       "espnId": "349",
-      "wins": 6,
+      "wins": 7,
       "losses": 5,
-      "played": 11,
+      "played": 12,
       "scheduled": 12,
-      "remaining": 1,
+      "remaining": 0,
       "excludedCCG": 0,
       "scheduleIncomplete": false,
       "games": [
@@ -13251,9 +13251,9 @@
         {
           "week": 15,
           "date": "2026-12-12T20:00:00.000Z",
-          "completed": false,
-          "result": null,
-          "score": null,
+          "completed": true,
+          "result": "W",
+          "score": "27-24",
           "homeAway": "home",
           "oppName": "Navy Midshipmen",
           "oppAbbr": "NAVY",
@@ -16432,10 +16432,10 @@
     "2426": {
       "espnId": "2426",
       "wins": 5,
-      "losses": 6,
-      "played": 11,
+      "losses": 7,
+      "played": 12,
       "scheduled": 12,
-      "remaining": 1,
+      "remaining": 0,
       "excludedCCG": 0,
       "scheduleIncomplete": false,
       "games": [
@@ -16563,9 +16563,9 @@
         {
           "week": 15,
           "date": "2026-12-12T20:00:00.000Z",
-          "completed": false,
-          "result": null,
-          "score": null,
+          "completed": true,
+          "result": "L",
+          "score": "24-27",
           "homeAway": "away",
           "oppName": "Army Black Knights",
           "oppAbbr": "ARMY",
